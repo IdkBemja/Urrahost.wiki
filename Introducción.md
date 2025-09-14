@@ -1,11 +1,15 @@
 # Introducción
 
-**Urrahost** es un emprendimiento chileno dedicado a ofrecer soluciones web modernas, accesibles y confiables. Aquí encontrarás la documentación técnica para quienes deseen colaborar, mejorar y adaptar el proyecto.
-
-Este espacio está dirigido a desarrolladores, diseñadores y colaboradores técnicos interesados en contribuir con plantillas, mejoras de funcionalidad y nuevas características.
+**Urrahost** es un emprendimiento chileno dedicado a ofrecer servicios de hosting y plantillas modernas para desarrolladores web. Este espacio está dirigido a equipos técnicos que deseen desplegar proyectos rápidamente usando nuestras plantillas oficiales o sus propias soluciones.
 
 ## Público Objetivo
 
 - Desarrolladores web
 - Equipos técnicos de empresas
-- Colaboradores de proyectos open source
+- Colaboradores en proyectos open source
+
+## ¿Qué incluye la Wiki?
+
+- Guías paso a paso para desplegar tus proyectos en Urrahost usando plantillas oficiales (Flask, PHP, etc).
+- Buenas prácticas y ejemplos para facilitar la integración.
+- Información sobre cómo contribuir y mejorar el ecosistema de plantillas.
