@@ -9,8 +9,6 @@ Bienvenido a la documentación técnica de **Urrahost**. Aquí encontrarás info
 - [Guía para Plantillas Personalizadas](./Guia-Plantillas-Personalizadas.md)
 - [Contribuir al Ecosistema](./Contribuir.md)
 - [Preguntas Frecuentes (FAQ)](./FAQ.md)
-- [Roadmap](./Roadmap.md)
-- [Licencia y Créditos](./Licencia.md)
 
 ---
 
